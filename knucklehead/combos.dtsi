@@ -39,7 +39,7 @@
     // right hand - closing bracket ]
     COMBO(rbkt, &kp RBKT, 19 8, L1 L2, COMBO_TERM_DEFAULT, COMBO_QUICK_TAP_MS)
 
-    // left hand - backslash \
+    // left hand - backslash (\)
     COMBO(backslash, &kp BACKSLASH, 4 17, L1 L2, COMBO_TERM_DEFAULT, COMBO_QUICK_TAP_MS)
     // right hand - pipe |
     COMBO(pipe, &kp PIPE, 7 18, L1 L2, COMBO_TERM_DEFAULT, COMBO_QUICK_TAP_MS)
